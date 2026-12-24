@@ -2,6 +2,8 @@
 
 A Pong-style tennis game against the computer, drawn on an HTML canvas. The first player to reach 3 points wins. I first made it in 2016, inspired by the early tennis video games.
 
+**[Play it here](https://reypena.github.io/tennis-game/)**
+
 ![The game running on an arcade cabinet](docs/screenshot.png)
 
 ## Controls

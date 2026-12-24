@@ -2,20 +2,39 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Tenis Game | Rey</title>
-  <link rel="icon" href="assets/img/logo/favicon-32x32.png" type="image/x-icon" height="4" width="4">
-  <link rel="stylesheet" href="assets/style/main.css" media="screen" title="no title" charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tennis Game | Rey</title>
+  <meta name="description" content="A Pong-style tennis game against the computer. First to 3 points wins.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/img/logo/favicon-32x32.png" type="image/png">
+  <link rel="stylesheet" href="assets/style/main.css">
 </head>
 <body>
-  <div class="main">
-    <a href="https://github.com/ReyPena/tennis-game" class="corner"><img src="assets/img/github.png" alt="github" height="50"/></a>
-    <div class="wrapper">
-      <h1>Tenis Game</h1>
-      <canvas id="gameCanvas" width="800" height="600"></canvas>
-    </div>
-  </div>
+  <a href="https://github.com/ReyPena/tennis-game" class="corner"><img src="assets/img/github.png" alt="Source code on GitHub" width="40" height="40"></a>
 
-  <script src="assets/scripts/engine.js" charset="utf-8"></script>
-  <script src="assets/scripts/mark.js" charset="utf-8"></script>
+  <main class="cabinet">
+    <header class="marquee">
+      <h1 data-lettering>Tennis Game</h1>
+    </header>
+
+    <div class="bezel">
+      <canvas id="gameCanvas" width="800" height="600" tabindex="0" role="img" aria-label="Tennis court. You play the left paddle."></canvas>
+    </div>
+
+    <div class="panel">
+      <div class="stick" id="stick" data-tilt="none" aria-hidden="true"><i class="shaft"></i><i class="knob"></i></div>
+      <button type="button" class="control start" id="start"><i class="cap" aria-hidden="true"></i><span class="label" data-lettering>Start</span></button>
+      <button type="button" class="control pause" id="pause" disabled><i class="cap" aria-hidden="true"></i><span class="label" data-lettering>Pause</span></button>
+    </div>
+
+    <div class="base">
+      <p class="help mouse" data-lettering>Move with the mouse or arrow keys. Space to pause.</p>
+      <p class="help touch" data-lettering>Drag anywhere to move your paddle.</p>
+    </div>
+  </main>
+
+  <p id="status" class="visually-hidden" role="status"></p>
+  <noscript><p class="noscript">This game needs JavaScript.</p></noscript>
+  <script type="module" src="assets/scripts/main.js"></script>
 </body>
 </html>

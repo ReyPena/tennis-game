@@ -1,23 +1,16 @@
 {
-  "name": "tenis-game",
-  "version": "1.0.0",
-  "description": "Basic tennis game using html canvas and js",
-  "main": "server.js",
+  "name": "tennis-game",
+  "version": "2.0.0",
+  "private": true,
+  "description": "A Pong-style tennis game on an HTML canvas",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.js"
+    "test": "node --test"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ReyPena/tennis-game.git"
   },
   "author": "Rey",
-  "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/ReyPena/tennis-game/issues"
-  },
-  "homepage": "https://github.com/ReyPena/tennis-game#readme",
-  "dependencies": {
-    "express": "^4.14.0"
-  }
+  "license": "ISC"
 }
